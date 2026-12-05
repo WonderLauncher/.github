@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="460" viewBox="0 0 460 460" role="img" aria-labelledby="title desc">
+  <title id="title">Wonder</title>
+  <desc id="desc">A four-pointed comet with a pale tapered trail on a deep slate ground.</desc>
+  <defs>
+    <linearGradient id="trail" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#C7E0FF" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#C7E0FF" stop-opacity="0.8"/>
+      <stop offset="1" stop-color="#8FC0FF" stop-opacity="0.95"/>
+    </linearGradient>
+    <radialGradient id="aura" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#A5CEFF" stop-opacity="0.16"/>
+      <stop offset="0.55" stop-color="#A5CEFF" stop-opacity="0.05"/>
+      <stop offset="1" stop-color="#A5CEFF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="core" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#EAF4FF" stop-opacity="0.28"/>
+      <stop offset="0.5" stop-color="#EAF4FF" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#EAF4FF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="460" height="460" fill="#0E1316"/>
+  <circle cx="293.8" cy="282.2" r="205" fill="url(#aura)"/>
+  <circle cx="293.8" cy="282.2" r="96" fill="url(#core)"/>
+  <g>
+    <path d="M272.07 219.58 L264.74 215.04 L257.35 210.54 L249.9 206.1 L242.38 201.7 L234.81 197.34 L227.17 193.03 L219.47 188.76 L211.71 184.54 L203.89 180.36 L196.01 176.22 L188.07 172.12 L180.06 168.05 L172 164.03 L163.87 160.04 L155.68 156.08 L147.43 152.16 L139.12 148.26 L130.75 144.4 L122.32 140.57 L113.83 136.75 L105.28 132.96 L96.68 129.19 L88.02 125.42 L79.31 121.66 L70.56 117.88 L61.8 114 L61.8 114 L61.8 114 L69.91 119.08 L77.86 124.32 L85.67 129.65 L93.36 135.05 L100.94 140.51 L108.4 146.02 L115.75 151.58 L122.99 157.18 L130.11 162.82 L137.12 168.51 L144.03 174.23 L150.82 179.98 L157.5 185.77 L164.07 191.6 L170.53 197.45 L176.88 203.34 L183.13 209.25 L189.26 215.19 L195.28 221.16 L201.19 227.16 L206.99 233.18 L212.67 239.22 L218.25 245.29 L223.72 251.38 L229.08 257.49 L234.33 263.62 Z" fill="url(#trail)"/>
+    <path d="M293.8 163.3 Q317.58 258.42 412.7 282.2 Q317.58 305.98 293.8 401.1 Q270.02 305.98 174.9 282.2 Q270.02 258.42 293.8 163.3 Z" fill="#A5CEFF"/>
+    <path d="M293.8 225.36 Q305.17 270.83 350.64 282.2 Q305.17 293.57 293.8 339.04 Q282.43 293.57 236.96 282.2 Q282.43 270.83 293.8 225.36 Z" fill="#EAF4FF"/>
+    <path d="M125.6 298.44 Q131.63 322.57 155.76 328.6 Q131.63 334.63 125.6 358.76 Q119.57 334.63 95.44 328.6 Q119.57 322.57 125.6 298.44 Z" fill="#7FB3F0"/>
+    <path d="M369.2 86.16 Q374.77 108.43 397.04 114 Q374.77 119.57 369.2 141.84 Q363.63 119.57 341.36 114 Q363.63 108.43 369.2 86.16 Z" fill="#EAF4FF"/>
+    <path d="M206.8 358.76 Q210.05 371.75 223.04 375 Q210.05 378.25 206.8 391.24 Q203.55 378.25 190.56 375 Q203.55 371.75 206.8 358.76 Z" fill="#5E96D8"/>
+  </g>
+</svg>
