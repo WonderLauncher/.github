@@ -1,70 +1,80 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/WonderLauncher/.github/main/profile/assets/hero.svg">
-  <img alt="Wonder：一颗带亮芯的彗星，旁边是一块分成两个功能区的工作区，摆着实例、启动、便笺与外观面板。" src="https://raw.githubusercontent.com/WonderLauncher/.github/main/profile/assets/hero-light.svg">
-</picture>
+# 奇想启动器 · Wonder Launcher
 
-Wonder（奇想启动器）是一款面向 Minecraft Java 版的独立桌面启动器。实例、启动按钮、日志、便笺都是组件，拖到顺手的位置就好；组件库可以单独打开，临时用一下里面的工具。
+Wonder 是一款面向 Minecraft Java 版的独立桌面启动器。把常玩的实例、启动按钮、下载进度和便笺摆在同一张桌面上。组件库也可以单独打开，需要时直接使用里面的工具。
 
-**0.9.0 开发预览** · Windows x64 / Linux x64 原生发行 · macOS 从源码构建
+**0.9.2 开发预览** · Windows x64 与 Linux x64 提供下载 · macOS 可从源码构建
 
-[下载][releases] · [使用指南][guides] · [第一次启动][first-run] · [源码][repo]
+[下载][releases] · [第一次启动][first-run] · [使用指南][guides] · [启动器源码][repo] · [插件仓库][plugins]
 
-## 桌面不是列表
+![Wonder 0.9.2 的默认主页，Minecraft 场景背景上显示启动面板和实例、账户、下载、设置、插件快捷方式][shot-home]
 
-![三个动作：从组件库拖出添加，拖动分隔边拆分，拖回组件库移除](https://raw.githubusercontent.com/WonderLauncher/.github/main/profile/assets/moves.svg)
+*默认主页截图，使用演示实例与离线身份。*
 
-从组件库拖出一份，松手就落在指针处；拖动分隔边，把一个功能区拆成两个；把快捷方式拖回组件库，这一处入口消失，内容仍留在库里。
+## 布置自己的桌面
 
-同一应用可以有多处入口，共享同一份内容，每个快捷方式独立保存位置。放不下时，区标题上出现页码；暂时不用的区域收成侧条，悬停展开。整块桌面可以导出为 `.wonderlayout`，换台机器再导入。
+从组件库拖出快捷方式，按需要切换成图标、横条、卡片或面板。一个应用可以放多份快捷方式，它们共享内容，各自保存位置和外观。功能区可以拆分、分页或收进侧栏，收起后用紧凑入口显示状态。
 
-## 一个工作区，做完全部
+右键进入面板编辑，可移动面板内的控件，也可恢复默认位置。面板可以放自己的背景图，组件背景的不透明度可全局设置或逐个调整。磨砂玻璃与扁平纯色风格都可搭配明暗主题和强调色。[桌面与个性化指南][desktop-guide]
 
-- **实例与启动**：登记已有游戏目录，安装游戏与加载器，为每个实例单独指定 Java、内存和游戏目录。启动前默认校验本地文件，缺失或损坏时修复后继续。
-- **下载中心**：按分类、关键词和游戏版本筛选模组、整合包、资源包、光影与数据包；数据包可以直接装进选中的世界。
-- **账户**：微软、离线与第三方 Yggdrasil 账户。微软登录会检查游戏权限，离线身份仅用于本地启动。
-- **插件**：从仓库浏览或导入 ZIP，查看代码分析结果后决定是否启用；插件可以向组件库加入工具。
-- **外观**：磨砂玻璃与扁平纯色两种界面风格，可搭配明暗主题和强调色；动效支持减少动态、关闭动画，以及 50%–200% 的速度。
+![左右分区的 Wonder 桌面。左侧是启动台，右侧是便笺和正在编辑的实例面板，虚线标出可拖动的控件][shot-panel]
 
-组件库里有设置、便笺、启动器状态、实例管理、启动游戏、启动日志、账户管理、下载和插件，每一项都能在桌面上放多份。
+分享或迁移桌面时，可以导出 `.wonderdesktop` 布局包。功能区、面板控件位置、组件背景不透明度、背景图和各项个性化设置都可以分别勾选。
 
-## 下载
+![导出桌面布局包窗口，可分别勾选面板位置、组件背景不透明度、背景图、主题和动效][shot-package]
 
-发行文件都在 [v0.9.0 发行页][releases]。便携版自带 .NET 运行时，适合首次离线使用；轻量版功能相同，缺少 .NET 10 时自动从微软下载，校验 SHA-512 后安装到当前用户目录。
+## 管理游戏和资源
 
-| 使用环境 | 便携版 | 轻量版 |
+- 导入已有实例，或安装 Minecraft 和加载器。每个实例可指定 Java、内存和游戏目录。启动前默认检查游戏文件，发现缺失或损坏会询问是否修复。修复会补齐所需文件和 Java，保留存档、模组和配置。[实例与启动][instance-guide]
+- 按内容类型、分类和游戏版本找模组、整合包、资源包、光影包和数据包。数据包可直接装进选中的世界。导出 `.mrpack` 时，可以逐项选择随包分发的内容。[下载与整合包][download-guide]
+- 在微软、离线和第三方 Yggdrasil 账户之间切换。微软登录会校验游戏权限。[账户与认证][accounts-guide]
+
+## 下载与更新
+
+| 平台 | 便携版（自带 .NET） | 标准轻量版（按需安装 .NET） |
 | --- | --- | --- |
-| Windows x64 | `Wonder-0.9.0-win-x64.exe` | `Wonder-0.9.0-win-x64-lightweight.exe` |
-| Linux x64 | `Wonder-0.9.0-linux-x64` | `Wonder-0.9.0-linux-x64-lightweight` |
-| macOS Intel / Apple Silicon | 从源码构建对应架构的 `.app`，本地签名后试用 | — |
+| Windows x64 | [下载 EXE][win-portable] | [下载轻量 EXE][win-light] |
+| Linux x64 | [下载程序][linux-portable] | [下载轻量程序][linux-light] |
+| macOS Intel / Apple Silicon | [从源码构建并本地签名][build-guide] | — |
 
-首次打开：点左上角 **WONDER → 组件库**，从「下载」安装游戏，或在「实例管理」登记已有目录；再到「账户管理」选择身份，点「启动游戏」。
+在 **设置 → 启动器设置 → 启动器更新** 检查新版。标准轻量版可开启自动更新，默认关闭。便携版可打开下载链接，退出后手动替换程序。更新后继续使用原来的 `WonderData/` 和游戏目录。[更新说明][update-guide]
 
-更新时先退出 Wonder，把新版应用放回原来的 `WonderData/` 旁。布局、设置、账户与实例登记都在那里，游戏与存档另存于实例目录。
+反馈可从启动器设置直接发送。遥测默认关闭，可单独选择是否开启。[反馈与隐私][privacy]
 
-## 从源码构建
+## Wonder Plugins
 
-需要 .NET 10 SDK；发布脚本另需 PowerShell 7.4+。
+**Wonder Plugins** 是 Wonder 的官方插件仓库，提供启动器读取的公开索引、插件收录规范和 SDK 示例。插件作者各自发布 ZIP，索引按版本记录下载地址、SHA-256 和人工验证状态。
 
-```powershell
-dotnet build Wonder.slnx -c Release
-dotnet run --project src/Wonder.Desktop/Wonder.Desktop.csproj
+在启动器的 **插件 → 在线仓库** 可查看版本、来源与人工验证状态。插件可为组件库添加工具或交互教程。启动器会在启用前展示分析结果和风险提示。[插件仓库][plugins] · [玩家使用指南][plugin-guide] · [插件提交指南][plugin-submission] · [SDK 示例][plugin-example] · [公开索引][plugin-index]
 
-# Windows x64 便携版，产物在 artifacts/Wonder-win-x64/
-pwsh -File packaging/Wonder.Publish.ps1 -Runtime win-x64
-```
+![启动器内的在线插件仓库，显示 HelloWonder 和启动器使用教程，以及各版本的安装入口和人工验证状态][shot-plugins]
 
-`-Runtime` 还接受 `linux-x64`、`osx-x64`、`osx-arm64`；省略时一次构建四个目标，并在 `artifacts/` 生成源码包与 SHA-256 校验清单。
+Wonder 由社区独立开发，与 Mojang、Microsoft 无官方隶属关系。原创代码和文档使用 **GPL-3.0-only**，含 GPLv3 第 7(b)、7(c)、7(e) 条允许的附加条款。[许可与第三方声明][license]
 
-## 许可
-
-Wonder 的原创代码与文档采用 **GPL-3.0-only**，附 GPLv3 第 7(b)、7(c)、7(e) 条允许的署名、修改标识与商标条款；允许合规商业使用。分发程序时须提供该版本的对应源码，并保留项目及第三方声明。
-
-Wonder 由社区独立开发，与 Mojang、Microsoft 无官方隶属或背书关系。
-
-维护者 TouristH · [Issues][issues] · [radiafidw@gmail.com](mailto:radiafidw@gmail.com)
+维护者 TouristH · [问题反馈][issues] · [邮件联系](mailto:radiafidw@gmail.com)
 
 [repo]: https://github.com/WonderLauncher/Wonder-Launcher
-[releases]: https://github.com/WonderLauncher/Wonder-Launcher/releases/tag/v0.9.0
-[guides]: https://github.com/WonderLauncher/Wonder-Launcher/blob/main/Guides/README.md
-[first-run]: https://github.com/WonderLauncher/Wonder-Launcher/blob/main/Wonder.md
+[releases]: https://github.com/WonderLauncher/Wonder-Launcher/releases/tag/v0.9.2
+[first-run]: https://github.com/WonderLauncher/Wonder-Launcher/blob/v0.9.2/Wonder.md
+[guides]: https://github.com/WonderLauncher/Wonder-Launcher/blob/v0.9.2/Guides/README.md
+[desktop-guide]: https://github.com/WonderLauncher/Wonder-Launcher/blob/v0.9.2/Guides/13-wonder-ui-foundation.md
+[instance-guide]: https://github.com/WonderLauncher/Wonder-Launcher/blob/v0.9.2/Guides/18-instance-management-and-launch.md
+[download-guide]: https://github.com/WonderLauncher/Wonder-Launcher/blob/v0.9.2/Guides/33-download-center.md
+[accounts-guide]: https://github.com/WonderLauncher/Wonder-Launcher/blob/v0.9.2/Guides/26-account-management.md
+[build-guide]: https://github.com/WonderLauncher/Wonder-Launcher/blob/v0.9.2/Guides/32-native-cross-platform.md
+[update-guide]: https://github.com/WonderLauncher/Wonder-Launcher/blob/v0.9.2/Guides/14-settings-component.md#更新启动器
+[privacy]: https://github.com/WonderLauncher/Wonder-Launcher/blob/v0.9.2/PRIVACY.md
+[win-portable]: https://github.com/WonderLauncher/Wonder-Launcher/releases/download/v0.9.2/Wonder-0.9.2-win-x64.exe
+[win-light]: https://github.com/WonderLauncher/Wonder-Launcher/releases/download/v0.9.2/Wonder-0.9.2-win-x64-lightweight.exe
+[linux-portable]: https://github.com/WonderLauncher/Wonder-Launcher/releases/download/v0.9.2/Wonder-0.9.2-linux-x64
+[linux-light]: https://github.com/WonderLauncher/Wonder-Launcher/releases/download/v0.9.2/Wonder-0.9.2-linux-x64-lightweight
+[plugins]: https://github.com/WonderLauncher/Wonder-Plugins
+[plugin-guide]: https://github.com/WonderLauncher/Wonder-Launcher/blob/v0.9.2/Guides/35-plugins.md
+[plugin-submission]: https://github.com/WonderLauncher/Wonder-Plugins/blob/main/CONTRIBUTING.md
+[plugin-example]: https://github.com/WonderLauncher/Wonder-Plugins/tree/main/examples/Wonder.Example.Hello
+[plugin-index]: https://raw.githubusercontent.com/WonderLauncher/Wonder-Plugins/main/public/v1/index.json
+[license]: https://github.com/WonderLauncher/Wonder-Launcher/tree/v0.9.2#许可与联系
 [issues]: https://github.com/WonderLauncher/Wonder-Launcher/issues
+[shot-home]: https://raw.githubusercontent.com/WonderLauncher/.github/main/profile/assets/screenshots/0.9.2/desktop.png
+[shot-panel]: https://raw.githubusercontent.com/WonderLauncher/.github/main/profile/assets/screenshots/0.9.2/panel-edit.png
+[shot-package]: https://raw.githubusercontent.com/WonderLauncher/.github/main/profile/assets/screenshots/0.9.2/desktop-package.png
+[shot-plugins]: https://raw.githubusercontent.com/WonderLauncher/.github/main/profile/assets/screenshots/0.9.2/plugin-registry.png
