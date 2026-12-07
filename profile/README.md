@@ -1,5 +1,7 @@
 # 奇想启动器 · Wonder Launcher
 
+**简体中文** · [English](https://github.com/WonderLauncher/.github/blob/main/profile/README.en.md)
+
 Wonder 是一款面向 Minecraft Java 版的独立桌面启动器。把常玩的实例、启动按钮、下载进度和便笺摆在同一张桌面上。组件库也可以单独打开，需要时直接使用里面的工具。
 
 **0.9.2 开发预览** · Windows x64 与 Linux x64 提供下载 · macOS 可从源码构建
